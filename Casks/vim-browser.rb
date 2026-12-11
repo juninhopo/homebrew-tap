@@ -1,6 +1,6 @@
 cask "vim-browser" do
-  version "0.2.19"
-  sha256 "47d92188bb4a948f0ff4e6b283344ce5a2513351463d6f8d3a9c578d66e12f5b"
+  version "0.2.20"
+  sha256 "004721cd9007aa317c3bc476ca4b9e12e23c375a1ef47080f1b5ed588dfcd957"
 
   url "https://github.com/juninhopo/vim-browser/releases/download/v#{version}/VimBrowser-macos-arm64.tar.gz"
   name "VimBrowser"
